@@ -1,0 +1,383 @@
+/* Existing styles in onza.css can remain; add these below */
+
+/* /sistema/css/onza.css - Arquivo CSS completo com modificações para centralizar kits, alinhá-los lado a lado e adicionar espaço entre eles */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.alert {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.alert.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Modificações principais: Centralizar kits, alinhar lado a lado e adicionar espaço */
+.produtos {
+    display: flex;
+    justify-content: center;  /* Centraliza horizontalmente na tela */
+    flex-wrap: wrap;          /* Permite quebra de linha em telas pequenas */
+    gap: 20px;                /* Espaço de 20px entre os kits */
+}
+
+.produto {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex: 0 1 250px;          /* Largura base de 250px para alinhar lado a lado, flexível */
+}
+
+.produto img.logo-kit {
+    max-width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.produto h4 {
+    margin: 10px 0;
+}
+
+.produto p {
+    margin: 5px 0;
+}
+
+.produto button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.produto button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .card {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+    
+    .produtos {
+        gap: 15px;  /* Reduz espaço em telas pequenas */
+    }
+    
+    .produto {
+        flex: 0 1 200px;  /* Ajusta largura para telas menores */
+    }
+}
+
+/* Modern Button Styles */
+.btn-modern {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, #ffa500, #ff8c00); /* Gradient from orange to darker orange */
+    color: #000; /* Black text for contrast */
+    border: none;
+    border-radius: 10px; /* Rounded corners */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); /* Subtle text shadow */
+    box-shadow: 0 4px 8px rgba(255, 165, 0, 0.3); /* Initial shadow */
+    transition: all 0.3s ease; /* Smooth transitions for all properties */
+    margin-top: 10px; /* Space above the button */
+}
+
+.btn-modern:hover {
+    background: linear-gradient(45deg, #ff8c00, #ff4500); /* Darker gradient on hover */
+    box-shadow: 0 6px 12px rgba(255, 165, 0, 0.5); /* Enhanced shadow */
+    transform: scale(1.05); /* Slight scale up on hover */
+}
+
+.btn-modern:active {
+    transform: scale(0.98); /* Slight scale down on click */
+    box-shadow: 0 2px 4px rgba(255, 165, 0, 0.3); /* Reduced shadow on click */
+}
+
+/* Optional: Ensure button fits well in the produto div */
+.produto {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+/* Estilos para a tela de login moderna */
+.login-body {
+    background-color: white; /* Fundo branco conforme solicitado */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.login-container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+}
+
+.login-container h2 {
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border-color: #ffa500;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.3);
+    outline: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, #ffa500, #ff8c00);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 8px rgba(255, 165, 0, 0.3);
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background: linear-gradient(45deg, #ff8c00, #ff4500);
+    box-shadow: 0 6px 12px rgba(255, 165, 0, 0.5);
+    transform: scale(1.05);
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 4px rgba(255, 165, 0, 0.3);
+}
+
+.login-container p {
+    margin-top: 20px;
+    color: #666;
+}
+
+.login-container a {
+    color: #ffa500;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade para a tela de login */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 30px;
+        max-width: 90%;
+    }
+    
+    .login-container h2 {
+        font-size: 24px;
+    }
+}
+/* Estilos gerais para o site Onza Cosméticos */
+/* Adicione aqui outros estilos globais, como para navegação, rodapé, etc., se necessário */
+
+/* Estilos específicos para a página de login */
+body.login {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #000; /* Fundo preto */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #ffa500; /* Laranja para texto geral */
+}
+
+.login-container {
+    background-color: #000; /* Fundo preto para o contêiner */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(255, 165, 0, 0.5); /* Glow laranja neon no contêiner */
+    text-align: center; /* Centraliza todos os elementos dentro da div */
+    max-width: 400px;
+    width: 100%;
+    border: 2px solid #ffa500; /* Borda laranja */
+}
+
+.login-container img {
+    max-width: 150px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 10px #ffa500); /* Glow laranja no logo */
+}
+
+.login-container h2 {
+    margin-bottom: 30px;
+    color: #ffa500;
+    text-shadow: 0 0 10px #ffa500, 0 0 20px #ffa500, 0 0 30px #ffa500; /* Efeito neon laranja no título */
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 5px;
+    color: #ffa500;
+    text-shadow: 0 0 5px #ffa500, 0 0 10px #ffa500; /* Efeito neon nos labels */
+    font-weight: bold;
+    text-align: left; /* Mantém alinhamento à esquerda para labels, mas o container centraliza tudo */
+}
+
+.login-container input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0 20px 0;
+    border: 2px solid #ffa500; /* Borda laranja */
+    border-radius: 8px;
+    background-color: #000; /* Fundo preto nas caixas */
+    color: #ffa500; /* Texto laranja */
+    font-size: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.5); /* Glow neon nas caixas */
+    transition: box-shadow 0.3s ease; /* Transição suave para hover */
+}
+
+.login-container input:focus {
+    outline: none;
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.8); /* Glow mais intenso no foco */
+}
+
+.login-container button {
+    width: 100%;
+    padding: 15px;
+    background-color: #ffa500; /* Fundo laranja no botão */
+    color: #000; /* Texto preto */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #000; /* Sombra leve no texto do botão */
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.5); /* Glow neon no botão */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container button:hover {
+    background-color: #ff8c00; /* Laranja mais escuro no hover */
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.8); /* Glow mais intenso */
+}
+
+.error {
+    color: red;
+    margin-bottom: 20px;
+}
+
+/* Adicione mais estilos aqui para outras páginas ou componentes do site */

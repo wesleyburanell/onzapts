@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela de Login Moderna - Sistema de Bonificação</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #000; /* Fundo preto */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #ffa500; /* Laranja para texto geral */
+        }
+        .login-container {
+            background-color: #000; /* Fundo preto para o contêiner */
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(255, 165, 0, 0.5); /* Glow laranja neon no contêiner */
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            border: 2px solid #ffa500; /* Borda laranja */
+        }
+        .login-container img {
+            max-width: 150px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 10px #ffa500); /* Glow laranja no logo */
+        }
+        .login-container h2 {
+            margin-bottom: 30px;
+            color: #ffa500;
+            text-shadow: 0 0 10px #ffa500, 0 0 20px #ffa500, 0 0 30px #ffa500; /* Efeito neon laranja no título */
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+        .login-container label {
+            display: block;
+            margin-bottom: 5px;
+            color: #ffa500;
+            text-shadow: 0 0 5px #ffa500, 0 0 10px #ffa500; /* Efeito neon nos labels */
+            font-weight: bold;
+            text-align: left; /* Alinhamento à esquerda para labels, mas centralizado no geral */
+        }
+        .login-container input {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0 20px 0;
+            border: 2px solid #ffa500; /* Borda laranja */
+            border-radius: 8px;
+            background-color: #000; /* Fundo preto nas caixas */
+            color: #ffa500; /* Texto laranja */
+            font-size: 16px;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(255, 165, 0, 0.5); /* Glow neon nas caixas */
+            transition: box-shadow 0.3s ease; /* Transição suave para hover */
+        }
+        .login-container input:focus {
+            outline: none;
+            box-shadow: 0 0 20px rgba(255, 165, 0, 0.8); /* Glow mais intenso no foco */
+        }
+        .login-container button {
+            width: 100%;
+            padding: 15px;
+            background-color: #ffa500; /* Fundo laranja no botão */
+            color: #000; /* Texto preto */
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            text-shadow: 0 0 5px #000; /* Sombra leve no texto do botão */
+            box-shadow: 0 0 10px rgba(255, 165, 0, 0.5); /* Glow neon no botão */
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .login-container button:hover {
+            background-color: #ff8c00; /* Laranja mais escuro no hover */
+            box-shadow: 0 0 20px rgba(255, 165, 0, 0.8); /* Glow mais intenso */
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <img src="logo-opcional.png" alt="Logo do Sistema" style="display: block; margin: 0 auto;"> <!-- Placeholder para logo; substitua ou remova -->
+        <h2>Login</h2>
+        <form action="/login" method="post">
+            <label for="username">Usuário</label>
+            <input type="text" id="username" name="username" placeholder="Digite seu usuário" required>
+            
+            <label for="password">Senha</label>
+            <input type="password" id="password" name="password" placeholder="Digite sua senha" required>
+            
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
+</body>
+</html>
